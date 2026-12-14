@@ -1,0 +1,6 @@
+url: https://github.com/3shisan3/dsh-plugin-model-relay
+name: 3shisan3/dsh-plugin-model-relay
+category: model
+description:
+  en: Try backup models in order when a DSH model request fails before streaming starts.
+  zh: DSH 模型请求在输出前遇到限流等故障时，按顺序尝试备用模型。
